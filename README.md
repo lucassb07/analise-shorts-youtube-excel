@@ -74,7 +74,7 @@ Principais indicadores:
 
 ## 🔎 Principais Insights
 
-![Insights](insights.png)
+![Insights](Insights.png)
 
 A análise mostrou que:
 
