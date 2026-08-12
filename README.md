@@ -6,6 +6,12 @@ O objetivo foi identificar quais formatos de conteúdo apresentaram melhor desem
 
 ---
 
+## 📌 Apresentação do projeto
+
+![Apresentação](apresentação.png)
+
+---
+
 ## 🎯 Objetivo
 
 Analisar o desempenho dos Shorts publicados no canal e responder perguntas como:
@@ -43,25 +49,9 @@ Analisar o desempenho dos Shorts publicados no canal e responder perguntas como:
 
 ---
 
-## 📈 Métricas analisadas
-
-Entre as principais métricas utilizadas estão:
-
-- Visualizações
-- Média de visualizações por tipo de conteúdo
-- Continuaram assistindo (%)
-- Porcentagem média visualizada
-- Inscritos por 1.000 visualizações
-- Likes por 1.000 visualizações
-- Desempenho por faixa de duração
-
----
-
 ## 📊 Dashboard
 
 ![Dashboard](dashboard.png)
-
-O dashboard reúne os principais indicadores e permite comparar o desempenho dos diferentes formatos de conteúdo.
 
 Principais indicadores:
 
@@ -85,12 +75,6 @@ A análise mostrou que:
 
 ---
 
-## 📌 Apresentação do projeto
-
-![Apresentação](apresentação.png)
-
----
-
 ## 📂 Arquivo do projeto
 
 O arquivo Excel disponível neste repositório contém:
@@ -109,5 +93,3 @@ O arquivo Excel disponível neste repositório contém:
 **Lucas Souza Barros**
 
 Estudante de Análise de Dados
-
-Projeto desenvolvido para portfólio com foco em prática de Excel, Power Query, análise de dados e criação de dashboards.
